@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="Upcoming events at Revival Assembly — AZUSA Conference, Sunday services, prayer meetings, and special gatherings." />
+  <meta name="theme-color" content="#D62828" />
+  <title>Events — Revival Assembly</title>
+  <link rel="icon" type="image/jpeg" href="images/logo.jpg" />
+  <link rel="apple-touch-icon" href="images/logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="nav" id="main-nav" data-transparent="true">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">
+        <img src="images/logo.jpg" alt="Revival Assembly logo" class="nav__logo-img" />
+        <div>
+          <div class="nav__logo-text">Revival Assembly</div>
+          <div class="nav__logo-sub">Shekinah Glory</div>
+        </div>
+      </a>
+      <ul class="nav__links">
+        <li><a href="about.html" class="nav__link">About</a></li>
+        <li><a href="sermons.html" class="nav__link">Sermons</a></li>
+        <li><a href="ministries.html" class="nav__link">Ministries</a></li>
+        <li><a href="events.html" class="nav__link nav__link--active">Events</a></li>
+        <li><a href="gallery.html" class="nav__link">Gallery</a></li>
+        <li><a href="find-help.html" class="nav__link nav__link--find-help">Find Help</a></li>
+        <li><a href="contact.html" class="nav__link">Contact</a></li>
+      </ul>
+      <div class="nav__actions">
+        <a href="give.html" class="btn btn--ghost btn--sm">Give</a>
+        <a href="plan-visit.html" class="btn btn--primary btn--sm">Plan a Visit</a>
+        <button class="nav__menu-btn" id="menu-btn" aria-label="Open menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-nav" id="mobile-nav">
+    <button class="mobile-nav__close" id="mobile-nav-close">✕</button>
+    <ul class="mobile-nav__links">
+      <li><a href="index.html" class="mobile-nav__link">Home</a></li>
+      <li><a href="about.html" class="mobile-nav__link">About</a></li>
+      <li><a href="sermons.html" class="mobile-nav__link">Sermons</a></li>
+      <li><a href="ministries.html" class="mobile-nav__link">Ministries</a></li>
+      <li><a href="events.html" class="mobile-nav__link">Events</a></li>
+      <li><a href="gallery.html" class="mobile-nav__link">Gallery</a></li>
+      <li><a href="find-help.html" class="mobile-nav__link mobile-nav__link--find-help">Find Help</a></li>
+      <li><a href="plan-visit.html" class="mobile-nav__link">Plan a Visit</a></li>
+      <li><a href="give.html" class="mobile-nav__link">Give</a></li>
+      <li><a href="contact.html" class="mobile-nav__link">Contact</a></li>
+    </ul>
+  </div>
+
+  <main>
+
+    <div class="page-hero">
+      <span class="page-hero__label">What's Coming</span>
+      <h1 class="page-hero__title">Upcoming Events</h1>
+      <p class="page-hero__subtitle">
+        From Sunday Glory Services to the AZUSA Conference — here's what God is doing
+        at Revival Assembly and how you can be part of it.
+      </p>
+    </div>
+
+    <!-- Featured: AZUSA -->
+    <section class="section">
+      <div class="container">
+        <div class="reveal" style="background: linear-gradient(135deg, var(--color-primary) 0%, #2a0a0a 100%); border-radius:24px; overflow:hidden; box-shadow:var(--shadow-xl);">
+          <div style="display:grid; grid-template-columns: 1fr 1fr; gap:0;" class="azusa-grid" id="azusa-grid">
+            <div style="aspect-ratio: 4/3; overflow:hidden; position:relative;">
+              <img src="images/gallery/worship-4.webp" alt="AZUSA Revival Conference" style="width:100%; height:100%; object-fit:cover;" />
+              <div style="position:absolute;inset:0;background:linear-gradient(135deg, rgba(214,40,40,0.35), rgba(10,10,10,0.45));"></div>
+            </div>
+            <div style="padding:48px; display:flex; flex-direction:column; justify-content:center; color:white;">
+              <span class="badge badge--accent" style="margin-bottom:16px; align-self:flex-start;">Annual Fire Conference</span>
+              <h2 style="color:white; margin-bottom:16px; font-size:36px;">AZUSA Revival 2026</h2>
+              <p style="color:rgba(255,255,255,0.78); line-height:1.7; margin-bottom:8px;">
+                The annual fire conference of worship, prayer, and revival convened by
+                Apostle General Anselm Madubuko. Over two decades strong — and still burning.
+              </p>
+              <p style="color:var(--color-accent-light); font-weight:700; letter-spacing:0.06em; margin-top:16px; margin-bottom:24px;">📅 July 20–27, 2026 · Revival Assembly, Ogba</p>
+              <div style="display:flex; gap:12px; flex-wrap:wrap;">
+                <a href="contact.html" class="btn btn--primary">Register Interest</a>
+                <a href="https://www.facebook.com/AzusaRevival" target="_blank" rel="noopener" class="btn btn--ghost">Follow AZUSA</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <style>
+      @media (max-width: 900px) {
+        #azusa-grid { grid-template-columns: 1fr !important; }
+        #azusa-grid > div:last-child { padding: 32px !important; }
+      }
+    </style>
+
+    <!-- Weekly + Monthly -->
+    <section class="section section--warm">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-header__label">This Week &amp; Beyond</span>
+          <h2>Service Schedule &amp; Special Events</h2>
+        </div>
+
+        <div style="display:flex; flex-direction:column; gap:16px;" class="reveal">
+
+          <div class="event-card">
+            <div class="event-card__date">
+              <div class="event-card__day">31</div>
+              <div class="event-card__month">May</div>
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__title">Sunday Glory Service</div>
+              <div class="event-card__meta">
+                <span>🕘 9:00am</span>
+                <span>📍 Main Auditorium</span>
+                <span>🎤 Apostle Madubuko</span>
+              </div>
+            </div>
+            <a href="plan-visit.html" class="btn btn--primary btn--sm">Attend</a>
+          </div>
+
+          <div class="event-card">
+            <div class="event-card__date">
+              <div class="event-card__day">03</div>
+              <div class="event-card__month">Jun</div>
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__title">Wednesday Word &amp; Prayer Service</div>
+              <div class="event-card__meta">
+                <span>🕕 6:00pm</span>
+                <span>📍 Main Auditorium</span>
+              </div>
+            </div>
+            <a href="contact.html" class="btn btn--secondary btn--sm">Details</a>
+          </div>
+
+          <div class="event-card">
+            <div class="event-card__date">
+              <div class="event-card__day">06</div>
+              <div class="event-card__month">Jun</div>
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__title">Youth Fire Friday</div>
+              <div class="event-card__meta">
+                <span>🕔 5:00pm</span>
+                <span>📍 Youth Hall</span>
+                <span>🔥 For ages 16–35</span>
+              </div>
+            </div>
+            <a href="contact.html" class="btn btn--secondary btn--sm">Details</a>
+          </div>
+
+          <div class="event-card">
+            <div class="event-card__date">
+              <div class="event-card__day">14</div>
+              <div class="event-card__month">Jun</div>
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__title">Women of Revival Monthly Gathering</div>
+              <div class="event-card__meta">
+                <span>🕓 4:00pm</span>
+                <span>📍 Conference Room</span>
+              </div>
+            </div>
+            <a href="contact.html" class="btn btn--secondary btn--sm">Register</a>
+          </div>
+
+          <div class="event-card">
+            <div class="event-card__date">
+              <div class="event-card__day">28</div>
+              <div class="event-card__month">Jun</div>
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__title">Communion Service &amp; Watch Night</div>
+              <div class="event-card__meta">
+                <span>🕘 9:00pm</span>
+                <span>📍 Main Auditorium</span>
+              </div>
+            </div>
+            <a href="plan-visit.html" class="btn btn--primary btn--sm">Attend</a>
+          </div>
+
+          <div class="event-card">
+            <div class="event-card__date">
+              <div class="event-card__day">20</div>
+              <div class="event-card__month">Jul</div>
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__title">AZUSA Revival Camp Meeting 2026 — Day 1</div>
+              <div class="event-card__meta">
+                <span>🔥 7 Days of Fire</span>
+                <span>📍 Revival Assembly, Ogba</span>
+              </div>
+            </div>
+            <a href="contact.html" class="btn btn--primary btn--sm">Register</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background:var(--color-primary); text-align:center; padding:64px 0;">
+      <div class="container reveal">
+        <div style="max-width:560px; margin:0 auto;">
+          <h2 style="color:white; margin-bottom:16px;">Stay In The Know</h2>
+          <p style="font-size:17px; color:rgba(255,255,255,0.7); line-height:1.7; margin-bottom:32px;">Save our number on WhatsApp to receive event reminders, broadcast updates, and special announcements straight to your phone.</p>
+          <a href="https://wa.me/2347101112222" target="_blank" rel="noopener" class="btn btn--primary btn--lg">Save Our WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__logo">
+            <img src="images/logo.jpg" alt="logo" class="footer__logo-img" />
+            <div><span class="footer__logo-name">Revival Assembly</span><div class="footer__logo-sub">Shekinah Glory</div></div>
+          </a>
+          <p class="footer__tagline">A Bible-believing, Spirit-filled house of revival in Lagos. #NothingWorksAgainstUs</p>
+          <div class="footer__service-times">
+            <div class="footer__service-time"><span>Sunday</span><span>9:00am</span></div>
+            <div class="footer__service-time"><span>Wednesday</span><span>6:00pm</span></div>
+          </div>
+        </div>
+        <div><h4 class="footer__col-title">Explore</h4><ul class="footer__links"><li><a href="about.html" class="footer__link">About Us</a></li><li><a href="beliefs.html" class="footer__link">Our Beliefs</a></li><li><a href="ministries.html" class="footer__link">Ministries</a></li><li><a href="sermons.html" class="footer__link">Sermons</a></li><li><a href="gallery.html" class="footer__link">Gallery</a></li></ul></div>
+        <div><h4 class="footer__col-title">Connect</h4><ul class="footer__links"><li><a href="plan-visit.html" class="footer__link">Plan a Visit</a></li><li><a href="give.html" class="footer__link">Give Online</a></li><li><a href="contact.html#prayer" class="footer__link">Prayer Request</a></li><li><a href="contact.html" class="footer__link">Contact Us</a></li></ul></div>
+        <div><h4 class="footer__col-title">Find Us</h4><ul class="footer__links"><li><span class="footer__link" style="cursor:default;">1–7 Revival Close,<br>Ogba, Ikeja, Lagos.</span></li><li style="margin-top:8px;"><a href="tel:+2347101112222" class="footer__link">+234 710 111 2222</a></li><li><a href="mailto:info@revivalassemblyng.org" class="footer__link">info@revivalassemblyng.org</a></li></ul></div>
+      </div>
+      <div class="footer__bottom"><p>© 2026 Revival Assembly Ministries International.</p></div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/2347101112222" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" fill="white"/></svg>
+  </a>
+  <script src="js/main.js"></script>
+</body>
+</html>
